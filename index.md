@@ -9,6 +9,6 @@ title: <Your Name>
 ![Profile Picture]({{ "assets/images/profile-pic.jpg" | relative_url }}){: class="profile-image"}
 
  
-My name is Isaac Kahn, and I am pursuing a BS in Mechanical and Aerospace Engineering at Cornell Univeristy. I have a passion of complex, hands-on aerospace engineering, which I pursue through my position on the Cornell Rocketry Team (CRT). I am currently the parachute recovery system owner on CRT. This year, I have led a redesign of the entire recovery system, focusing on increased reliability and resiliency to transit hazards.
+My name is Isaac Kahn, and I am pursuing a BS in Mechanical Engineering at Cornell Univeristy. My expected graduation date is December 2027. I have a passion for complex, hands-on aerospace engineering, which I pursue through my position on the Cornell Rocketry Team (CRT). I am currently aRecovery and Payload Subteam Co-Lead on CRT, as well as the responsible engineer for the guided recovery system.
 
 Take a look at <a href="{{ "/projects/" | relative_url }}">my projects</a> and <a href="{{ "/cv/" | relative_url }}">CV</a>.
