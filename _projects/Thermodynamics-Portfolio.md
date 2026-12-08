@@ -3,7 +3,7 @@ layout: project
 title: Thermodynamic Analysis of the Rankine Power Station
 description: Thermo Project
 technologies: 
-image: /assets/images/systemphoto.jpg
+image: /assets/images/systemphoto.png
 ---
 
 
