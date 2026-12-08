@@ -8,10 +8,10 @@
 
 # Site Settings
 locale                   : "en-US"
-title                    : Your Name
+title                    : Isaac Kahn
 title_separator          : "-"
 subtitle                 : # site tagline that appears below site title in masthead
-name                     : Your Name
+name                     : Isaac Kahn
 description              : Your Name - Projects and CV 
 baseurl                  : "fa25-portfolio-IsaacKahn1" # Set this to your repo name 
 
