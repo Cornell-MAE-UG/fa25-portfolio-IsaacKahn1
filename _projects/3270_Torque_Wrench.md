@@ -2,7 +2,7 @@
 layout: project
 title: Modeling a Torque Wrench
 description: Utilizing Mechanics of Materials to analyze & design a torque wrench
-technologies: [Materials]
+technologies: CAD, FEA
 image: /assets/images/materials/improved-deformation.png
 ---
 
