@@ -35,16 +35,16 @@ image: /assets/images/materials/improved-deformation.png
 </div>
 
 <figure class="fig">
-  <img src="{{ "/assets/images/materials/hand-calcs.png" | relative_url }}" alt="Hand calculations for the baseline torque wrench">
+  <img src="{{ "/assets/images/hand-calcs.png" | relative_url }}" alt="Hand calculations for the baseline torque wrench">
   <figcaption>Hand calculations for the baseline design</figcaption>
 </figure>
 <div class="fig-row">
   <figure class="fig">
-    <img src="{{ "/assets/images/materials/og-def.png" | relative_url }}" alt="FEM total deformation of the baseline wrench">
+    <img src="{{ "/assets/images/og-def.png" | relative_url }}" alt="FEM total deformation of the baseline wrench">
     <figcaption>Baseline FEM deformation: 0.466 in at the tip</figcaption>
   </figure>
   <figure class="fig">
-    <img src="{{ "/assets/images/materials/og-stress.png" | relative_url }}" alt="FEM normal stress of the baseline wrench">
+    <img src="{{ "/assets/images/g-stress.png" | relative_url }}" alt="FEM normal stress of the baseline wrench">
     <figcaption>Baseline FEM normal stress, peaking at the head</figcaption>
   </figure>
 </div>
@@ -74,7 +74,7 @@ image: /assets/images/materials/improved-deformation.png
 <p>We lengthened the handle to 20 in, which lowers the tip force to 30 lbf for the same 600 in·lbf. The cross-section is 0.54 in × 0.55 in. We added fillets where the handle meets the drive head to reduce the stress concentration that dominated the baseline.</p>
 <div class="fig-row">
   <figure class="fig">
-    <img src="{{ "/assets/images/materials/cad-pics.png" | relative_url }}" alt="CAD model showing the 20 inch length and 0.54 by 0.55 inch cross-section">
+    <img src="{{ "/assets/images/cad-pics.png" | relative_url }}" alt="CAD model showing the 20 inch length and 0.54 by 0.55 inch cross-section">
     <figcaption>20 in handle length, 0.54 x 0.55 in cross section</figcaption>
   </figure>
 </div>
@@ -99,26 +99,26 @@ image: /assets/images/materials/improved-deformation.png
 <p>We fixed the outer faces of the drive square (using zero displacement) and applied a 30 lbf (133.45 N) force perpendicular to the face at the handle tip.</p>
 <div class="fig-row">
   <figure class="fig">
-    <img src="{{ "/assets/images/materials/bcs.png" | relative_url }}" alt="Fixed displacement support on the drive square faces">
+    <img src="{{ "/assets/images/bcs.png" | relative_url }}" alt="Fixed displacement support on the drive square faces">
     <figcaption>Displacement support on the drive faces</figcaption>
   </figure>
   <figure class="fig">
-    <img src="{{ "/assets/images/materials/force.png" | relative_url }}" alt="30 lbf force at the handle tip">
+    <img src="{{ "/assets/images/force.png" | relative_url }}" alt="30 lbf force at the handle tip">
     <figcaption>30 lbf load at the tip</figcaption>
   </figure>
 </div>
 <p>The peak normal stress is 38.4 ksi in tension and 38.5 ksi in compression, both at the fillet beside the drive. That is less than a third of the baseline’s 130.8 ksi peak, so the fillets did their job. The tip deflection is 1.13 in, about 11% above the hand value of 1.02 in, the same agreement we saw in the baseline. It is within the project requirement.</p>
 <div class="fig-row">
   <figure class="fig">
-    <img src="{{ "/assets/images/materials/improved-stress.png" | relative_url }}" alt="FEM normal stress at the filleted head of the improved design">
+    <img src="{{ "/assets/images/improved-stress.png" | relative_url }}" alt="FEM normal stress at the filleted head of the improved design">
     <figcaption>Normal stress peaks at the fillet</figcaption>
   </figure>
   <figure class="fig">
-    <img src="{{ "/assets/images/materials/improved-max.png" | relative_url }}" alt="Close-up on max normal stress at the filleted head of the improved design">
+    <img src="{{ "/assets/images/improved-max.png" | relative_url }}" alt="Close-up on max normal stress at the filleted head of the improved design">
     <figcaption>38.4 ksi peak stress</figcaption>
   </figure>
   <figure class="fig">
-    <img src="{{ "/assets/images/materials/improved-deformation.png" | relative_url }}" alt="FEM total deformation of the improved design">
+    <img src="{{ "/assets/images/improved-deformation.png" | relative_url }}" alt="FEM total deformation of the improved design">
     <figcaption>1.13 in tip deflection</figcaption>
   </figure>
 </div>
