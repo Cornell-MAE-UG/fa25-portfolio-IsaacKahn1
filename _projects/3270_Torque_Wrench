@@ -1,9 +1,9 @@
 ---
 layout: project
-title: Torque Wrench Design and FEM Analysis
+title: Torque Wrench Analysis
 description: MAE 3270
-technologies: CAD, FEM, Aluminum 7075-T6
-image: /assets/images/torque-wrench/cover.png
+technologies: CAD, FEA
+image: /assets/images/Impeller.png
 ---
 
 We analyzed a baseline torque wrench with hand calculations and FEM, then designed our own in Aluminum 7075-T6.
