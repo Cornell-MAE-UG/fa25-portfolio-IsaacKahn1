@@ -44,7 +44,7 @@ image: /assets/images/materials/improved-deformation.png
     <figcaption>Baseline FEM deformation: 0.466 in at the tip</figcaption>
   </figure>
   <figure class="fig">
-    <img src="{{ "/assets/images/g-stress.png" | relative_url }}" alt="FEM normal stress of the baseline wrench">
+    <img src="{{ "/assets/images/og-stress.png" | relative_url }}" alt="FEM normal stress of the baseline wrench">
     <figcaption>Baseline FEM normal stress, peaking at the head</figcaption>
   </figure>
 </div>
