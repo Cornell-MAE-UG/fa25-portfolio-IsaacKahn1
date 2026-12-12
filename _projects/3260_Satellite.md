@@ -1,7 +1,8 @@
 ---
 layout: project
 title: "Geostationary Satellite Control System (MAE 3260)"
-description: "Satellite control via reaction wheels and RCS thrusters, guiding Professor Campbell's yacht to the Galapagos."
+description: "Satellite control via reaction wheels and RCS thrusters, tracaking Professor Campbell's yacht."
+image: assets/images/Lacrosee_sat.jpg
 ---
 
 <style>
